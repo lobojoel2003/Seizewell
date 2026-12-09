@@ -21,7 +21,7 @@ dependencies:
 
   # Storage (encrypted, on-device only)
   drift: ^2.35.4
-  sqlite3: ^3.9.1
+  sqlite3: ^3.9.3
   flutter_secure_storage: ^11.2.0
   path_provider: ^2.1.6
   path: ^1.9.1
@@ -29,13 +29,13 @@ dependencies:
   # Reports, charts and exports
   pdf: ^3.13.1
   printing: ^5.15.1
-  fl_chart: ^1.3.1
+  fl_chart: ^1.3.2
   share_plus: ^13.3.1
   file_picker: ^13.4.0
   intl: ^0.20.2
 
   # Platform integrations
-  flutter_local_notifications: ^23.0.3
+  flutter_local_notifications: ^23.0.4
   timezone: ^0.11.2
   quick_actions: ^1.1.1
   local_auth: ^3.0.2
